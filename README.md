@@ -29,9 +29,9 @@ Cay OS is a Debian 13-based desktop system with a fully custom desktop layer. No
 
 ## ⬇️ 下载 / Download
 
-见 Releases：`CayOS-1.0-debian13-amd64.iso`（约 1.3GB）+ `.sha256` 校验文件。
+见 Releases：ISO 约 1.3GB，分 3 卷（part00/part01/part02）+ `.sha256`。合并：`cat CayOS-1.0-debian13-amd64.iso.part* > CayOS-1.0-debian13-amd64.iso`（Windows 用 `copy /b` 按 part00+part01+part02 顺序合并）。
 
-See Releases: `CayOS-1.0-debian13-amd64.iso` (~1.3 GB) + `.sha256` checksum.
+See Releases: ISO ~1.3 GB in 3 parts + `.sha256`; merge with the command above.
 
 SHA256: `b80cb3e6c22808d785f7366d597d4a1cea12a56cbc8fec72492f6fc08c4fe262`
 
